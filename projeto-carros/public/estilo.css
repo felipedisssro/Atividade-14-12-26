@@ -1,0 +1,197 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #f5f5f5;
+}
+
+.largura {
+    width: 92%;
+    max-width: 900px;
+    margin: auto;
+}
+
+.topo {
+    background: white;
+    border-bottom: 1px solid #ccc;
+}
+
+.menu, main, .rodape {
+    padding: 16px 0;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.menu nav {
+    line-height: 1.8;
+}
+
+.menu nav a {
+    margin-right: 12px;
+}
+
+a {
+    color: inherit;
+}
+
+.marca, .preco, dt, .erro, .aviso {
+    font-weight: bold;
+}
+
+.marca {
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.cartao, .caixa {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 16px;
+    overflow-wrap: break-word;
+}
+
+.cartao h2 {
+    margin: 0 0 8px;
+    font-size: 20px;
+}
+
+.cartao p {
+    margin: 6px 0;
+}
+
+.cartao .preco {
+    margin-top: 12px;
+    font-size: 18px;
+}
+
+.resumo, .resultado {
+    color: #555;
+}
+
+.filtros {
+    display: grid;
+    grid-template-columns: 2fr 1fr auto;
+    align-items: end;
+    gap: 14px;
+}
+
+.filtros label {
+    margin-top: 0;
+}
+
+.filtro-acoes {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.botao {
+    display: inline-block;
+    background: #245581;
+    color: white;
+    border: 1px solid #245581;
+    border-radius: 4px;
+    padding: 8px 12px;
+    text-decoration: none;
+}
+
+.botao:hover:not(:disabled) {
+    background: #193f62;
+}
+
+.cartao .botao {
+    margin-top: 6px;
+}
+
+.login, .formulario {
+    max-width: 440px;
+}
+
+label {
+    display: block;
+    margin: 12px 0 4px;
+}
+
+input:not([type="hidden"]), select, textarea {
+    width: 100%;
+    padding: 6px;
+    font: inherit;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: default;
+    opacity: 0.6;
+}
+
+form > .botao {
+    margin-top: 12px;
+}
+
+.menu form, .acoes form {
+    display: inline;
+}
+
+.tabela {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+dd {
+    margin: 0 0 8px;
+}
+
+.descricao {
+    white-space: pre-wrap;
+}
+
+.rodape {
+    border-top: 1px solid #ccc;
+    font-size: 14px;
+}
+
+@media (max-width: 750px) {
+    .catalogo {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 520px) {
+    .catalogo, .filtros {
+        grid-template-columns: 1fr;
+    }
+}
